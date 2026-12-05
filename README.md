@@ -12,6 +12,14 @@ Zak asked to see the conversion formula. Here it is:
 t_real = 2 × t_ZST
 ```
 
+## Motivation
+
+We always want to play video games. Zak is always late. For years this was
+treated as a scheduling problem. It is a physics problem.
+
+With ZST, the lobby can finally be planned: take whatever Zak says, double it,
+and queue a match in the meantime. You will finish it. You may finish two.
+
 ## Project status
 
 | Claim | Status |
